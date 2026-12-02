@@ -13,6 +13,14 @@ export const ensureStatic = "navigation";
 // Params are read outside <Suspense> on purpose, for the 404
 export const instant = false;
 
+// Cards already in view on load skip the animation
+function revealClass(index: number) {
+  if (index >= 3) return "reveal-on-scroll";
+  if (index === 2) return "max-lg:reveal-on-scroll";
+  if (index === 1) return "max-md:reveal-on-scroll";
+  return "";
+}
+
 export function generateStaticParams() {
   return categories.map((category) => ({ category: category.slug }));
 }
@@ -46,8 +54,7 @@ export default async function CategoryPage({ params }: PageProps<"/[category]">)
               key={project.title}
               project={project}
               priority={index === 0}
-              // The first desktop row is already in view on load
-              className={index >= 3 ? "reveal-on-scroll" : ""}
+              className={revealClass(index)}
             />
           ))}
         </div>
