@@ -21,7 +21,7 @@ export function CallToAction() {
             id="cta-heading"
             className="mx-auto text-h1-mobile md:max-w-83.75 md:text-[2.5rem] md:leading-10 lg:mx-0 lg:max-w-67"
           >
-            Let&apos;s talk about your project
+            Let’s talk about your project
           </h2>
           <p className="mt-4 text-body-mobile md:mx-auto md:max-w-tablet-text md:text-body lg:mx-0">
             Ready to take it to the next level? Contact us today and find out how our expertise can

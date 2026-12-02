@@ -36,9 +36,9 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="mt-6 text-body-mobile md:mt-8 md:text-body lg:max-w-hero-text">
-              Ready to take it to the next level? Let&apos;s talk about your project or idea and
-              find out how we can help your business grow. If you are looking for unique digital
-              experiences that&apos;s relatable to your users, drop us a line.
+              Ready to take it to the next level? Let’s talk about your project or idea and find out
+              how we can help your business grow. If you are looking for unique digital experiences
+              that’s relatable to your users, drop us a line.
             </p>
           </div>
 
