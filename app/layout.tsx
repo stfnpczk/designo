@@ -3,6 +3,7 @@ import { Jost } from "next/font/google";
 
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const jost = Jost({
@@ -11,10 +12,8 @@ const jost = Jost({
   variable: "--font-jost",
 });
 
-const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-
 export const metadata: Metadata = {
-  metadataBase: new URL(productionHost ? `https://${productionHost}` : "http://localhost:3000"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Designo",
     template: "%s | Designo",
