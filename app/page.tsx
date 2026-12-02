@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <div className="relative isolate overflow-x-clip">
       <Leaf className="top-80 left-0" />
-      <Leaf className="top-[107.75rem] right-0 rotate-180" />
+      <Leaf className="top-431 right-0 rotate-180" />
 
       <Hero />
 

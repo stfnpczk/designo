@@ -11,7 +11,7 @@ type ProjectCardProps = {
 export function ProjectCard({ project, priority = false, className = "" }: ProjectCardProps) {
   return (
     <article
-      className={`group relative isolate cursor-pointer overflow-hidden rounded-card bg-pale-peach text-center md:grid md:grid-cols-[21.1875rem_1fr] md:items-center lg:block ${className}`}
+      className={`group relative isolate overflow-hidden rounded-card bg-pale-peach text-center md:grid md:grid-cols-[21.1875rem_1fr] md:items-center lg:block ${className}`}
     >
       <span
         aria-hidden="true"

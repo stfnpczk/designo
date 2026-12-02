@@ -32,7 +32,7 @@ export function CategoryCard({ category, tallDesktopImage }: CategoryCardProps) 
         className="absolute inset-0 -z-10 bg-black/50 transition-colors duration-300 group-hover:bg-peach/80 group-focus-visible:bg-peach/80"
       />
 
-      <span>
+      <div>
         <h3 className="text-[1.75rem] leading-9 font-medium tracking-[0.0875rem] uppercase md:text-h2 md:leading-12 md:tracking-[0.125rem]">
           {category.title}
         </h3>
@@ -48,7 +48,7 @@ export function CategoryCard({ category, tallDesktopImage }: CategoryCardProps) 
             <path d="M1 1l4 4-4 4" stroke="currentColor" strokeWidth="2" fill="none" />
           </svg>
         </span>
-      </span>
+      </div>
     </Link>
   );
 }

@@ -18,7 +18,7 @@ export default function ContactPage() {
     <div className="relative isolate overflow-clip pb-30 lg:pb-40">
       <Leaf className="top-182.5 left-[calc(50%-17.875rem)]" />
 
-      <section aria-labelledby="contact-heading" className="md:container-page">
+      <div className="md:container-page">
         <div className="relative isolate overflow-hidden bg-peach px-6 py-18 text-white md:rounded-card md:px-card-inset-tablet md:py-17.75 lg:flex lg:h-120 lg:items-center lg:justify-between lg:gap-8 lg:py-0 lg:pr-24 lg:pl-card-inset">
           <Image
             src={patternMobile}
@@ -46,7 +46,7 @@ export default function ContactPage() {
             <ContactForm labelledBy="contact-heading" />
           </div>
         </div>
-      </section>
+      </div>
 
       <div className="mt-30 lg:mt-40">
         <LocationLinks />

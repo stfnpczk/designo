@@ -9,7 +9,7 @@ import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 export function AboutHero() {
   return (
-    <section className="md:container-page">
+    <div className="md:container-page">
       <div className="relative isolate overflow-hidden bg-peach text-center text-white md:rounded-card lg:grid lg:min-h-120 lg:grid-cols-[1fr_42.84%] lg:text-left">
         <Image
           src={patternMobile}
@@ -42,6 +42,6 @@ export function AboutHero() {
           </p>
         </div>
       </div>
-    </section>
+    </div>
   );
 }

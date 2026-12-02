@@ -19,7 +19,7 @@ const controlClasses = [
   // 16px on touch screens so iOS doesn't zoom in on focus
   "text-[0.9375rem] leading-6.5 font-medium text-white caret-white placeholder:text-white/50 pointer-coarse:text-[1rem]",
   "outline-hidden transition-shadow duration-200 focus:shadow-[0_2px_0_var(--color-white)]",
-  "autofill:shadow-[inset_0_0_0_100px_var(--color-peach)] autofill:focus:shadow-[inset_0_0_0_100px_var(--color-peach),0_2px_0_var(--color-white)]",
+  "autofill:shadow-[inset_0_0_0_100vmax_var(--color-peach)] autofill:focus:shadow-[inset_0_0_0_100vmax_var(--color-peach),0_2px_0_var(--color-white)]",
   "autofill:[-webkit-text-fill-color:var(--color-white)]",
 ].join(" ");
 

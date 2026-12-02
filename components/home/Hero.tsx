@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 
 export function Hero() {
   return (
-    <section className="md:container-page">
+    <div className="md:container-page">
       <div className="relative isolate h-210.75 overflow-hidden bg-peach text-center text-white md:rounded-card lg:h-160 lg:text-left">
         <Image
           src={pattern}
@@ -35,6 +35,6 @@ export function Hero() {
           className="absolute top-75.5 left-1/2 -z-10 max-w-none -translate-x-1/2 md:top-71.25 lg:-top-7.75 lg:right-[calc(-4.5625rem-(69.375rem-100%)*0.163)] lg:left-auto lg:translate-x-0"
         />
       </div>
-    </section>
+    </div>
   );
 }
