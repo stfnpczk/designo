@@ -1,0 +1,3 @@
+# Files listed in .gitignore are skipped too.
+pnpm-lock.yaml
+assets/
