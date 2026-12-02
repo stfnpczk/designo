@@ -36,8 +36,8 @@ The bonus (interactive maps) is not included; the Locations page uses the static
 
 ### Links
 
-- Solution URL: _to be added_
-- Live Site URL: _to be added_
+- Solution URL: https://www.frontendmentor.io/solutions/designo-multi-page-website-UW9RomZgvT
+- Live Site URL: https://designo-gules.vercel.app/
 
 ## My process
 
