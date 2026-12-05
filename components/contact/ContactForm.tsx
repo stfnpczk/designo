@@ -125,10 +125,11 @@ export function ContactForm({ labelledBy }: { labelledBy: string }) {
         className="flex flex-col items-center gap-10 text-center outline-hidden motion-safe:animate-fade-up md:items-start md:gap-6 md:text-left"
       >
         <p className="text-body-mobile font-medium md:text-body">
-          Thanks{state.name ? `, ${state.name}` : ""}. We’ll be in touch soon.
+          Thanks{state.name ? `, ${state.name}` : ""}. This is a demo form, so your message wasn’t
+          sent.
         </p>
         <Button variant="light" onClick={() => setRestarted(true)}>
-          Send another message
+          Back to the form
         </Button>
       </div>
     );

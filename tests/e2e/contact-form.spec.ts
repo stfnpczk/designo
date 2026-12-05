@@ -74,11 +74,13 @@ test("valid submit without phone shows the thank-you message", async ({ page }) 
   await page.getByRole("button", { name: "Submit" }).click();
 
   const status = page.getByRole("status");
-  await expect(status).toContainText("Thanks, Rose. We’ll be in touch soon.");
+  await expect(status).toContainText(
+    "Thanks, Rose. This is a demo form, so your message wasn’t sent.",
+  );
   await expect(status).toBeFocused();
   await expectNoAxeViolations(page);
 
-  await page.getByRole("button", { name: "Send another message" }).click();
+  await page.getByRole("button", { name: "Back to the form" }).click();
   await expect(field(page, "Name")).toHaveValue("");
   await expect(field(page, "Name")).toBeFocused();
 });
